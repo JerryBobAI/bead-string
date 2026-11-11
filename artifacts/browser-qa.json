@@ -1,0 +1,142 @@
+{
+  "checks": [
+    {
+      "name": "[1440x960] 画布存在",
+      "ok": true,
+      "detail": "{\"exists\":true,\"w\":1440,\"h\":960}"
+    },
+    {
+      "name": "[1440x960] 无横向溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[1440x960] 按钮在视口内",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "真实点击珠盘触发结算",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "画布持续渲染（飞行动画期间两帧差分非零）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "UI 已穿计数与引擎一致",
+      "ok": true,
+      "detail": "chip=1 state=1"
+    },
+    {
+      "name": "连挂 3 颗错珠（含干扰珠）即失败",
+      "ok": true,
+      "detail": "{\"strung\":0,\"needle\":3,\"word\":\"SUN\",\"rarities\":{},\"status\":\"failed\",\"shelf\":0,\"basket\":0,\"boxed\":0,\"awaitBoxing\":false,\"boxOpen\":false,\"labels\":0}"
+    },
+    {
+      "name": "失败浮层出现",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "重试后恢复 playing 且清零",
+      "ok": true,
+      "detail": "{\"strung\":0,\"needle\":0,\"word\":\"MOON\",\"rarities\":{},\"status\":\"playing\",\"shelf\":0,\"basket\":0,\"boxed\":0,\"awaitBoxing\":false,\"boxOpen\":false,\"labels\":0}"
+    },
+    {
+      "name": "干扰色挂针成为死重",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "针珠随轮到自动滑上绳（本轮样本）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "按订单穿满触发 done",
+      "ok": true,
+      "detail": "{\"distractorStuck\":true,\"autoStrung\":true,\"status\":\"done\"}"
+    },
+    {
+      "name": "圆盘特写等玩家确认（挂柜按钮出现）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "挂上展示柜（架上有 1 条 + 展签）",
+      "ok": true,
+      "detail": "{\"strung\":0,\"needle\":0,\"word\":\"TEA\",\"rarities\":{\"HONEY\":0},\"status\":\"playing\",\"shelf\":1,\"basket\":0,\"boxed\":0,\"awaitBoxing\":false,\"boxOpen\":false,\"labels\":1}"
+    },
+    {
+      "name": "仪式结束后清零重开新单",
+      "ok": true,
+      "detail": "{\"strung\":0,\"needle\":0,\"word\":\"TEA\",\"rarities\":{\"HONEY\":0},\"status\":\"playing\",\"shelf\":1,\"basket\":0,\"boxed\":0,\"awaitBoxing\":false,\"boxOpen\":false,\"labels\":1}"
+    },
+    {
+      "name": "同名合成升级（柜上仍 1 条，珍稀度 → 稀有）",
+      "ok": true,
+      "detail": "{\"mergeOk\":{\"first\":\"HONEY\",\"status\":\"done\"},\"afterMerge\":{\"strung\":0,\"needle\":0,\"word\":\"MAGIC\",\"rarities\":{\"HONEY\":1},\"status\":\"playing\",\"shelf\":1,\"basket\":0,\"boxed\":0,\"awaitBoxing\":false,\"boxOpen\":false,\"labels\":1}}"
+    },
+    {
+      "name": "刷新后柜上收藏还在（存档恢复 + 展签重建）",
+      "ok": true,
+      "detail": "{\"strung\":0,\"needle\":0,\"word\":\"DREAM\",\"rarities\":{\"HONEY\":1},\"status\":\"playing\",\"shelf\":1,\"basket\":0,\"boxed\":0,\"awaitBoxing\":false,\"boxOpen\":false,\"labels\":1}"
+    },
+    {
+      "name": "设置面板单词表（30 词 + 英文释义 + 柜上标记）",
+      "ok": true,
+      "detail": "{\"title\":true,\"glow\":true,\"owned\":true}"
+    },
+    {
+      "name": "切中文后面板文案与释义跟随（偏好落盘 zh）",
+      "ok": true,
+      "detail": "{\"title\":true,\"glow\":true,\"pref\":\"zh\"}"
+    },
+    {
+      "name": "切回 EN 后文案恢复（偏好落盘 en）",
+      "ok": true,
+      "detail": "{\"title\":true,\"pref\":\"en\"}"
+    },
+    {
+      "name": "重置进度后柜清零且存档清除",
+      "ok": true,
+      "detail": "{\"afterResetProgress\":{\"strung\":0,\"needle\":0,\"word\":\"ANGEL\",\"rarities\":{},\"status\":\"playing\",\"shelf\":0,\"basket\":0,\"boxed\":0,\"awaitBoxing\":false,\"boxOpen\":false,\"labels\":0},\"saveGone\":true}"
+    },
+    {
+      "name": "[390x844] 画布存在",
+      "ok": true,
+      "detail": "{\"exists\":true,\"w\":390,\"h\":844}"
+    },
+    {
+      "name": "[390x844] 无横向溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[390x844] 按钮在视口内",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[360x740] 画布存在",
+      "ok": true,
+      "detail": "{\"exists\":true,\"w\":360,\"h\":740}"
+    },
+    {
+      "name": "[360x740] 无横向溢出",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "[360x740] 按钮在视口内",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": [],
+  "passed": 27,
+  "failed": 0
+}

@@ -1,0 +1,3 @@
+{"shelf":11,"shelfCount":11,"chains":[{"i":0,"word":"TEA","slot":0,"xMin":"-3.48","xMax":"-2.92"},{"i":1,"word":"HUG","slot":1,"xMin":"-1.88","xMax":"-1.32"},{"i":2,"word":"SKY","slot":2,"xMin":"-0.28","xMax":"0.28"},{"i":3,"word":"LOVE","slot":3,"xMin":"1.32","xMax":"1.88"},{"i":4,"word":"SUN","slot":4,"xMin":"2.92","xMax":"3.48"},{"i":5,"word":"MOM","slot":5,"xMin":"-3.48","xMax":"-2.92"},{"i":6,"word":"BEE","slot":6,"xMin":"-1.88","xMax":"-1.32"},{"i":7,"word":"STAR","slot":7,"xMin":"-0.28","xMax":"0.28"},{"i":8,"word":"MOON","slot":8,"xMin":"1.32","xMax":"1.88"},{"i":9,"word":"HOPE","slot":9,"xMin":"2.92","xMax":"3.48"},{"i":10,"word":"GLOW","slot":10,"xMin":"-3.48","xMax":"-2.92"}]}
+shot: artifacts/repro-full-shelf.png
+done

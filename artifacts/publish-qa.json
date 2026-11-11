@@ -1,0 +1,112 @@
+{
+  "ok": false,
+  "passed": 16,
+  "failed": 1,
+  "warnings": 2,
+  "checks": [
+    {
+      "name": "根目录 index.html",
+      "ok": true,
+      "warnOnly": false
+    },
+    {
+      "name": "index.html 相对路径",
+      "ok": true,
+      "warnOnly": false,
+      "detail": "双引号 src/href 无绝对路径(CSS/JS 另有专项检查)"
+    },
+    {
+      "name": "外部资源 HTTPS",
+      "ok": true,
+      "warnOnly": false
+    },
+    {
+      "name": "viewport-fit=cover",
+      "ok": true,
+      "warnOnly": false
+    },
+    {
+      "name": "index.html lang/title 英文化",
+      "ok": false,
+      "warnOnly": false,
+      "detail": "html lang=\"zh\" → 同步英文化"
+    },
+    {
+      "name": "无目录式资源引用",
+      "ok": true,
+      "warnOnly": true
+    },
+    {
+      "name": "整体积 ≤50MB(CrazyGames 初始下载;官方口径为首个 gameplayStart 前加载量,整体积是保守代理)",
+      "ok": true,
+      "warnOnly": false,
+      "detail": "3.8MB"
+    },
+    {
+      "name": "整体积 ≤20MB(移动端首页资格)",
+      "ok": true,
+      "warnOnly": true,
+      "detail": "3.8MB"
+    },
+    {
+      "name": "单文件 ≤200MB(itch)",
+      "ok": true,
+      "warnOnly": false,
+      "detail": "assets/hdri/brown_photostudio_02_1k.hdr 1.6MB"
+    },
+    {
+      "name": "文件数 ≤1000(itch)",
+      "ok": true,
+      "warnOnly": false,
+      "detail": "30 个"
+    },
+    {
+      "name": "路径长度 ≤240(itch)",
+      "ok": true,
+      "warnOnly": false
+    },
+    {
+      "name": "无 WAV 残留(应全部 OGG)",
+      "ok": true,
+      "warnOnly": true,
+      "detail": "全部音频已压缩格式"
+    },
+    {
+      "name": "无仅大小写不同的同名文件",
+      "ok": true,
+      "warnOnly": false
+    },
+    {
+      "name": "文件名无空格/非 ASCII 字符",
+      "ok": true,
+      "warnOnly": true
+    },
+    {
+      "name": "无 dot 文件(.DS_Store 等)",
+      "ok": false,
+      "warnOnly": true,
+      "detail": ".DS_Store, assets/.DS_Store"
+    },
+    {
+      "name": "CSS/JS 无绝对路径引用",
+      "ok": true,
+      "warnOnly": false
+    },
+    {
+      "name": "JS/页面无中文残留(英文化后)",
+      "ok": false,
+      "warnOnly": true,
+      "detail": "仍含中文: assets/index-kCkL1r3P.js, index.html(确认是否为预期内容文本)"
+    },
+    {
+      "name": "移动端 user-select:none(长按防选中/系统菜单)",
+      "ok": true,
+      "warnOnly": false
+    },
+    {
+      "name": "右键/长按 contextmenu 处理",
+      "ok": true,
+      "warnOnly": true
+    }
+  ]
+}
