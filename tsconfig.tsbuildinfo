@@ -1,1 +1,0 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/game/i18n.ts","./src/game/model.test.ts","./src/game/model.ts","./src/game/engine/gameengine.ts","./src/game/engine/assets.ts","./src/game/engine/audio.ts","./src/game/engine/interaction.ts","./src/game/engine/lighting.ts","./src/game/engine/save.ts","./src/game/engine/world.ts"],"version":"5.6.3"}
