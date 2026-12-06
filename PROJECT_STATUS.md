@@ -1,6 +1,6 @@
 # 项目状态
 
-更新时间：2026-11-11
+更新时间：2026-12-05
 
 > 项目为什么存在、怎么走到今天：见 `PROJECT_BACKGROUND.md`。本文档只管「当前是什么、验证了什么、边界在哪」。
 
@@ -99,6 +99,12 @@
   - UI 层：订单卡（拼词 + OrderDot）、针槽 2 格、展示架计数、帮助浮层（3 段）、失败浮层、「挂上展示柜」按钮（贴圆盘前缘投影）、设置面板（声音开关 + 重置进度）、右上角书本/齿轮 SVG 图标；
   - `window.__beadGame` 挂引擎实例（`debugState` 含 shelf 收藏数）供验证脚本结算与读状态。
 - 相对模板删除：kenney GLB 资产管线、存档系统、昼夜光照、放置状态机、寻路模块。
+
+## deep-life 登记（2026-12-05）
+
+- **做了什么**：登记进 deep-life 登记册（`works/bead-string.md`，端口 **8457**，`serveDir: dist`），serve-all 托管静态伺服；卡片截图 `deep-life/shots/bead-string.png`（1440×960 headless Playwright，`--use-angle=metal` 硬件渲染，帮助浮层已关）。`下一步`第 2 条「部署静态链接收集真人反馈」的局域网部分由此落地。
+- **验证了什么**：`build-registry.mjs` 门禁通过（35 条作品，shot 字段进 registry）；curl 实测 `http://localhost:8457/` 200、title 正确、JS 资产 761KB 加载、无 X-Stale-Dist 警告头（产物新鲜）；截图人工验收画面完整（木屋工作台 + 珠盘 + 手链线）。
+- **边界**：仅局域网伺服，未做公网部署；deep-life 主站按需启动（`predev`/`prebuild` 会重新跑 build-registry），登记数据已就绪。
 
 ## 验证状态（2026-11-12，v0.8）
 
