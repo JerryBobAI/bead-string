@@ -2,7 +2,7 @@
 
 给单词拼写做的实体手感实验：同色装饰珠归类分辨、字母珠按词穿链，穿好的单词手链挂进小木屋展示柜，中文展签 Q 弹浮现——COZY = 舒适。
 
-线上版本：[onemac.fun/bead-string/](https://onemac.fun/bead-string/)
+在线玩：[onemac.fun/study/bead-string/](https://onemac.fun/study/bead-string/) ｜ 档案页：[onemac.fun/works/bead-string/](https://onemac.fun/works/bead-string/)
 
 ## 本地运行
 
