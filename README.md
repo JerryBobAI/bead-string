@@ -4,6 +4,15 @@
 
 在线玩：[onemac.fun/study/bead-string/](https://onemac.fun/study/bead-string/) ｜ 档案页：[onemac.fun/works/bead-string/](https://onemac.fun/works/bead-string/)
 
+![穿珠手链首页，木屋工作台与首次玩法说明](docs/screenshots/home.jpg)
+
+<details>
+<summary>从珠盘里挑出字母，拼出 SWEET</summary>
+
+![从珠盘里挑出字母，拼出 SWEET](docs/screenshots/play.jpg)
+
+</details>
+
 ## 本地运行
 
 React 18 + three.js + Vite：
